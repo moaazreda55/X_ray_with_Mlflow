@@ -1,0 +1,8 @@
+env
+data
+mlruns
+.gitignore
+.gitattributes
+notebooks
+*.pyc
+*.csv
